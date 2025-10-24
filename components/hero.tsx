@@ -1,4 +1,5 @@
 import { Iphone } from "./iphone"
+import { AppMockup } from "./app-mockup"
 import { ArrowRight, AlertTriangle, CheckCircle, Shield } from "lucide-react"
 
 export default function Hero() {
@@ -67,7 +68,9 @@ export default function Hero() {
 
             {/* Center Column - iPhone */}
             <div className="flex justify-center">
-              <Iphone />
+              <Iphone src="/images/design-mode/image_2025-10-25_031530603_v7ipgn.png">
+              
+              </Iphone>
             </div>
 
             {/* Right Column - Scam Detected & Sender Safe Cards */}
